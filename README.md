@@ -19,6 +19,28 @@ git add index.html README.md
 ```
 git commit -m "archivos modificados"
 ```
-
-
+# publicacion en github
+- crear un repositorio en gituhb 
+## Asociar el repositorio local con el repositorio remoto
+```
+git remote add origin https://github.com/CanaviriGG/ramas-Git-Fullstsck.git
+```
+## verificar si ya esta asociado el repositorio local con el repositorio remoto
+```
+git remote -v
+```
+## publicar todos los cambios en github
+```
+git push origin master
+```
+## Crear una nueva rama 
+```
+git branch
+git branch desarrollo
+```
+## cambiar a la nueva rama 
+```
+git switch desarrollo
+git checkout desarrollo
+```
 
